@@ -1,57 +1,202 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>G.R TOOR LAW FIRM | Official Website</title>
-    <style>
-        body { font-family: 'Arial', sans-serif; margin: 0; padding: 0; color: #333; }
-        .header { background: #1b5e20; color: white; padding: 40px 20px; text-align: center; }
-        .container { max-width: 1000px; margin: 20px auto; padding: 20px; }
-        .section { margin-bottom: 30px; border-bottom: 2px solid #eee; padding-bottom: 20px; }
-        h1 { margin: 0; font-size: 2.5em; text-transform: uppercase; }
-        .contact-box { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
-        .info-card { background: #f9f9f9; padding: 15px; border-radius: 5px; }
-        .footer { background: #1b5e20; color: white; text-align: center; padding: 15px; margin-top: 50px; }
-        .highlight { color: #1b5e20; font-weight: bold; }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>G.R TOOR LAW FIRM | Official Website</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+--primary:#0f172a;
+--gold:#d4af37;
+--light:#f8fafc;
+--dark:#020617;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Poppins',sans-serif;background:var(--light);color:#333;line-height:1.6;}
+header{
+background:linear-gradient(rgba(2,6,23,0.85),rgba(2,6,23,0.85)),url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f');
+background-size:cover;
+background-position:center;
+color:white;
+text-align:center;
+padding:120px 20px;
+}
+header h1{
+font-family:'Cinzel',serif;
+font-size:48px;
+letter-spacing:3px;
+color:var(--gold);
+}
+header p{margin-top:15px;font-size:20px;color:#ddd;}
+.btn{
+display:inline-block;
+margin-top:25px;
+padding:14px 32px;
+background:var(--gold);
+color:black;
+text-decoration:none;
+border-radius:30px;
+font-weight:600;
+transition:0.3s;
+}
+.btn:hover{background:white;}
+nav{
+background:var(--primary);
+padding:18px;
+text-align:center;
+position:sticky;
+top:0;
+z-index:1000;
+}
+nav a{
+color:white;
+margin:0 18px;
+text-decoration:none;
+font-weight:500;
+transition:0.3s;
+}
+nav a:hover{color:var(--gold);} 
+.container{
+max-width:1200px;
+margin:70px auto;
+padding:0 20px;
+}
+.section{margin-bottom:80px;}
+.section h2{
+font-family:'Cinzel',serif;
+font-size:32px;
+margin-bottom:25px;
+color:var(--primary);
+position:relative;
+display:inline-block;
+}
+.section h2::after{
+content:'';
+position:absolute;
+width:60%;
+height:3px;
+background:var(--gold);
+left:0;
+bottom:-8px;
+}
+.card{
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 15px 35px rgba(0,0,0,0.08);
+transition:0.3s;
+}
+.card:hover{
+transform:translateY(-5px);
+box-shadow:0 20px 45px rgba(0,0,0,0.15);
+}
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+.highlight{color:var(--gold);font-weight:600;font-size:18px;}
+ul{margin-top:10px;padding-left:20px;}
+li{margin-bottom:10px;}
+.contact-box{
+background:var(--primary);
+color:white;
+padding:50px;
+border-radius:20px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:40px;
+}
+.contact-box h3{color:var(--gold);margin-bottom:15px;}
+footer{
+background:var(--dark);
+color:#aaa;
+text-align:center;
+padding:25px;
+font-size:14px;
+}
+@media(max-width:768px){
+header h1{font-size:32px;}
+header{padding:80px 20px;}
+}
+</style>
 </head>
 <body>
 
-<div class="header">
-    <h1>G.R TOOR LAW FIRM</h1>
-    <p>High Court & Subordinate Courts Legal Practitioners</p>
-</div>
+<header>
+<h1>G.R TOOR LAW FIRM</h1>
+<p>High Court & Subordinate Courts Legal Practitioners</p>
+<a href="tel:03457461644" class="btn">Book Consultation</a>
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#team">Our Team</a>
+<a href="#practice">Practice Areas</a>
+<a href="#contact">Contact</a>
+</nav>
 
 <div class="container">
-    <div class="section">
-        <h2>Basharat Rasul Babar Toor</h2>
-        <p class="highlight">Advocate High Court</p>
-        <p><strong>Legal Advisor:</strong> NRSP Bank, LOLC Bank, U Bank</p>
-        <p>Email: babartoor@gmail.com | Phone: 0345-7461644, 0300-7840810</p>
-    </div>
 
-    <div class="contact-box">
-        <div class="info-card">
-            <h3>Legal Team</h3>
-            <ul>
-                <li>Peerzada Hafizullah (Advocate High Court): 0300-4323533</li>
-                <li>Saim Babar Toor (Advocate)</li>
-                <li>Nauman Manzoor Toor (Advocate)</li>
-                <li>M. Yaseen Toor (Advocate): 0345-7888078</li>
-            </ul>
-        </div>
-        
-        <div class="info-card">
-            <h3>Office Location</h3>
-            <p>13 Quaid-e-Azam Block,<br>Near Thana City, Jaranwala</p>
-            <p><strong>Clerk:</strong> Akbar Iqbal (0341-7853653)</p>
-        </div>
-    </div>
+<div id="about" class="section">
+<h2>Senior Advocate</h2>
+<div class="card">
+<h3>Basharat Rasul Babar Toor</h3>
+<p class="highlight">Advocate High Court</p>
+<p><strong>Legal Advisor:</strong> NRSP Bank, LOLC Bank, U Bank</p>
+<p>Email: babartoor@gmail.com</p>
+<p>Phone: 0345-7461644 | 0300-7840810</p>
+</div>
 </div>
 
-<div class="footer">
-    <p>&copy; 2026 G.R TOOR LAW FIRM - Jaranwala</p>
+<div id="team" class="section">
+<h2>Our Legal Team</h2>
+<div class="grid">
+<div class="card">
+<ul>
+<li><strong>Peerzada Hafizullah</strong> (Advocate High Court)<br>0300-4323533</li>
+<li><strong>Saim Babar Toor</strong> (Advocate)</li>
+<li><strong>Nauman Manzoor Toor</strong> (Advocate)</li>
+<li><strong>M. Yaseen Toor</strong> (Advocate)<br>0345-7888078</li>
+</ul>
 </div>
+</div>
+</div>
+
+<div id="practice" class="section">
+<h2>Practice Areas</h2>
+<div class="grid">
+<div class="card">Corporate & Banking Law</div>
+<div class="card">Civil & Criminal Litigation</div>
+<div class="card">Family & Inheritance Law</div>
+<div class="card">Property & Land Disputes</div>
+</div>
+</div>
+
+<div id="contact" class="section">
+<h2>Office Location</h2>
+<div class="contact-box">
+<div>
+<h3>Address</h3>
+<p>13 Quaid-e-Azam Block,<br>Near Thana City, Jaranwala</p>
+<p><strong>Clerk:</strong> Akbar Iqbal (0341-7853653)</p>
+</div>
+<div>
+<h3>Quick Contact</h3>
+<p>📞 0345-7461644</p>
+<p>📧 babartoor@gmail.com</p>
+<a href="https://wa.me/923457461644" class="btn">WhatsApp Now</a>
+</div>
+</div>
+</div>
+
+</div>
+
+<footer>
+© 2026 G.R TOOR LAW FIRM | All Rights Reserved | Designed with Professional Excellence
+</footer>
 
 </body>
 </html>
+
